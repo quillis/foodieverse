@@ -1,0 +1,31 @@
+{
+  "id": "villette-copenhagen",
+  "slug": "villette",
+  "name": "Villette",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6891635,
+    "longitude": 12.5602974
+  },
+  "vibe": "hipster",
+  "serves": [
+    "coffee",
+    "lunch",
+    "dinner",
+    "beer-wine"
+  ],
+  "tags": [
+    "wine",
+    "events",
+    "christmas-market"
+  ],
+  "recommendation": "Relaxed cafe by day, hipster wine bar and dinner place by night. Villette is cozy in the winter and really fun in the summer. Come for the food, check out the frequent events - they do an excellent Christmas market.",
+  "googleMapsUrl": "https://maps.app.goo.gl/e2aSo4t3iWZTNAb16",
+  "website": null,
+  "address": "Fælledvej 12, 2200 Copenhagen N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
