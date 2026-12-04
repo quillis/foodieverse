@@ -1,0 +1,28 @@
+{
+  "id": "dispensary-whisk-e-y-and-beer-copenhagen",
+  "slug": "dispensary-whisk-e-y-and-beer",
+  "name": "Dispensary, Whisk(e)y & Beer",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6972902,
+    "longitude": 12.5446362
+  },
+  "vibe": "no-frills",
+  "serves": [
+    "cocktails",
+    "beer-wine"
+  ],
+  "tags": [
+    "whisky",
+    "craft-beer"
+  ],
+  "recommendation": "This is the best whisky bar in town, with an excellent beer selection if you aren't feeling the hard stuff. The whisky selection is phenomenal and the bartenders know their stuff. The inside is no-frills and relaxed, but the beverages are served precisely the way they should be. Great place to chill with a dram.",
+  "googleMapsUrl": "https://maps.app.goo.gl/DpESW7UtApNxPYZ89",
+  "website": null,
+  "address": "Nørrebrogade 184, 2200 Copenhagen N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
