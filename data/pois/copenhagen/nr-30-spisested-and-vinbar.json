@@ -1,0 +1,31 @@
+{
+  "id": "nr-30-spisested-and-vinbar-copenhagen",
+  "slug": "nr-30-spisested-and-vinbar",
+  "name": "Nr.30 Spisested & Vinbar",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6818955,
+    "longitude": 12.5634124
+  },
+  "vibe": "casual",
+  "serves": [
+    "dinner",
+    "beer-wine"
+  ],
+  "tags": [
+    "tiny",
+    "small-plates",
+    "prix-fixe",
+    "wine",
+    "reservations"
+  ],
+  "recommendation": "This place is tiny and excellent. Small plates and a lovely, reasonably priced prix fixe menu for a casual dinner. Excellent wine list with both traditional and unusual wines. You definitely want a reservation here.",
+  "googleMapsUrl": "https://maps.app.goo.gl/RWUTEdKSvSXa6Mdw8",
+  "website": null,
+  "address": "Nansensgade 30, 1366 København K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
