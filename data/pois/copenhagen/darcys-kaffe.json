@@ -1,0 +1,29 @@
+{
+  "id": "darcys-kaffe-copenhagen",
+  "slug": "darcys-kaffe",
+  "name": "Darcy's Kaffe",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6853205,
+    "longitude": 12.5532862
+  },
+  "vibe": "hipster",
+  "serves": [
+    "coffee",
+    "bakery",
+    "lunch"
+  ],
+  "tags": [
+    "coffee",
+    "work-friendly"
+  ],
+  "recommendation": "Cute hipster coffee shop, excellent coffee, really tasty lunch and pastries. They aren't too happy about your laptop on the table during the busy periods of the day - about half of the tables are laptop-free.",
+  "googleMapsUrl": "https://maps.app.goo.gl/L6SdJmM6t6M6UJoP7",
+  "website": null,
+  "address": "Rantzausgade 2, 2200 Copenhagen N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
