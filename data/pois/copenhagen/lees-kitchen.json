@@ -1,0 +1,27 @@
+{
+  "id": "lees-kitchen-copenhagen",
+  "slug": "lees-kitchen",
+  "name": "Lee's Kitchen",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6833154,
+    "longitude": 12.5556106
+  },
+  "vibe": "no-frills",
+  "serves": [
+    "lunch",
+    "dinner"
+  ],
+  "tags": [
+    "chinese"
+  ],
+  "recommendation": "Lee's provides excellent no-frills fare: good-quality food, fresh ingredients, and excellent flavour. It's still Westernised Chinese food, but it's closer to the real thing than most other places - quick and delicious. Open for dinner during the week, lunch and dinner during the weekend.",
+  "googleMapsUrl": "https://maps.app.goo.gl/UerbkvJ2ND5SMNrR7",
+  "website": null,
+  "address": "Åboulevard 13A, 1635 Copenhagen",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
