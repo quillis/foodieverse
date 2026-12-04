@@ -1,0 +1,29 @@
+{
+  "id": "bar-moro-copenhagen",
+  "slug": "bar-moro",
+  "name": "Bar Moro",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6930652,
+    "longitude": 12.5656463
+  },
+  "vibe": "casual",
+  "serves": [
+    "dinner",
+    "beer-wine"
+  ],
+  "tags": [
+    "french",
+    "wine",
+    "date-night"
+  ],
+  "recommendation": "Bar Moro can be as fancy or as casual as you want it - a French bistro that can be lovely and romantic at a table and fun and casual at the bar for dinner. The food is exquisite, the wine list is excellent, the decor is creative, and the bartenders are fun. Well worth your time.",
+  "googleMapsUrl": "https://maps.app.goo.gl/sdNjr8VHBzhpFWqH6",
+  "website": null,
+  "address": "Blegdamsvej 36, 2200 København N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
