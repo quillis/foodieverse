@@ -1,0 +1,30 @@
+{
+  "id": "lille-petra-copenhagen",
+  "slug": "lille-petra",
+  "name": "Lille Petra",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.68287,
+    "longitude": 12.5811342
+  },
+  "vibe": "hipster",
+  "serves": [
+    "bakery",
+    "lunch"
+  ],
+  "tags": [
+    "hidden-gem",
+    "outdoor-seating",
+    "design-shop",
+    "bakery"
+  ],
+  "recommendation": "Hidden inside a courtyard, this is another hipster lunch place that is also part design shop. They have really lovely courtyard seating in the summer and a cozy inside space with small and large tables in the winter. Both bakery and café, with an excellent and delicious food selection.",
+  "googleMapsUrl": "https://maps.app.goo.gl/JYjXQ69DFDUQoHLa8",
+  "website": null,
+  "address": "Kronprinsessegade 4, 1306 Copenhagen K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
