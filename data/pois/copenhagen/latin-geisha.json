@@ -1,0 +1,29 @@
+{
+  "id": "latin-geisha-copenhagen",
+  "slug": "latin-geisha",
+  "name": "Latin Geisha",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6706158,
+    "longitude": 12.5584339
+  },
+  "vibe": "hipster",
+  "serves": [
+    "dinner",
+    "cocktails"
+  ],
+  "tags": [
+    "japanese",
+    "cocktails",
+    "south-american"
+  ],
+  "recommendation": "What happens when South American chefs decide to play with Japanese-inspired recipes for dinner? From funky decor to creative cocktails to excellent, delicious food, Latin Geisha is an experience and it's worthwhile. This is hipster in its best form. There is something really compelling about the combination of flavours. Try it out, be daring!",
+  "googleMapsUrl": "https://maps.app.goo.gl/7eb61s2XJbxKSrxY8",
+  "website": null,
+  "address": "Istedgade 27, 1650 København V",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
