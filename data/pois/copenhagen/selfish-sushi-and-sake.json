@@ -1,0 +1,31 @@
+{
+  "id": "selfish-sushi-and-sake-copenhagen",
+  "slug": "selfish-sushi-and-sake",
+  "name": "Selfish Sushi and Sake",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6894691,
+    "longitude": 12.5581598
+  },
+  "vibe": "no-frills",
+  "serves": [
+    "lunch",
+    "dinner"
+  ],
+  "tags": [
+    "norrebro",
+    "tiny",
+    "hidden-gem",
+    "sake",
+    "japanese"
+  ],
+  "recommendation": "It doesn't look like much, but locals know that this tiny, no-frills sushi place is legit. Run by a Japanese family, the chef really knows what he is doing and has a soft spot for cold sake (which is why there is an excellent selection to choose from). The specials are always worth the money and everything is delicious. Open for lunch and dinner - if you want sushi in Nørrebro, this is my top choice.",
+  "googleMapsUrl": "https://maps.app.goo.gl/8EmKmswaG572KPTP8",
+  "website": null,
+  "address": "Elmegade 4, 2200 Copenhagen N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
