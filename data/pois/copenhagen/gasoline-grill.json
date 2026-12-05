@@ -1,0 +1,29 @@
+{
+  "id": "gasoline-grill-copenhagen",
+  "slug": "gasoline-grill",
+  "name": "Gasoline Grill",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.683242,
+    "longitude": 12.5851505
+  },
+  "vibe": "hipster",
+  "serves": [
+    "lunch",
+    "dinner"
+  ],
+  "tags": [
+    "burgers",
+    "city-center",
+    "takeaway"
+  ],
+  "recommendation": "There is a small gas station in the center of Copenhagen. You can get gas there, but you can also get some of the best burgers in town. When this place opened some years ago, it was so cool! Excellent in the summer but a bit tricky in the winter, since this is takeaway only. They are a local chain with many locations around town (at the airport and at Tivoli too), but this is the original. The burgers, of course, are excellent regardless of location. Open for lunch and dinner.",
+  "googleMapsUrl": "https://maps.app.goo.gl/7nBHHQzNqD4FZ6hE6",
+  "website": null,
+  "address": "Landgreven 10, 1301 Copenhagen K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
