@@ -1,0 +1,33 @@
+{
+  "id": "bevars-copenhagen",
+  "slug": "bevars",
+  "name": "Bevar's",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6884205,
+    "longitude": 12.5619704
+  },
+  "vibe": "no-frills",
+  "serves": [
+    "coffee",
+    "lunch",
+    "dinner",
+    "beer-wine"
+  ],
+  "tags": [
+    "work-friendly",
+    "tea",
+    "czech-beer",
+    "old-school",
+    "norrebro"
+  ],
+  "recommendation": "Unlike the proliferation of hipster coffee shops nearby, Bevar's has been around forever. This place is a no-frills neighbourhood coffee shop where people work during the day and hang out in the evenings. They have a nice menu for lunch and dinner, a reasonable loose-leaf tea selection and often Czech brew on tap.",
+  "googleMapsUrl": "https://maps.app.goo.gl/Rskv8DAFt34uxeCa7",
+  "website": null,
+  "address": "Ravnsborggade 10B, 2200 København N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
