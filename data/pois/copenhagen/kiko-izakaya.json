@@ -1,0 +1,30 @@
+{
+  "id": "kiko-izakaya-copenhagen",
+  "slug": "kiko-izakaya",
+  "name": "Kiko Izakaya",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6839099,
+    "longitude": 12.5698705
+  },
+  "vibe": "casual",
+  "serves": [
+    "lunch"
+  ],
+  "tags": [
+    "japanese",
+    "food-hall",
+    "city-center",
+    "local-ingredients",
+    "market"
+  ],
+  "recommendation": "Located in a corner of Torvehallerne, the fancy glass market in the center of Copenhagen, this casual lunch place is both unlikely and utterly delicious. The dishes are made with painstaking attention to detail and exceptional quality, and are both gorgeous and so very tasty. Yes, it is an eatery in a market, and you should plan to spend some time here. This isn't a place to \"grab a bite\", but you can if you want to and it will be delicious. The one non-plant-based restaurant from the people at Ark, their ingredients are local and their passion for the food is definitely there.",
+  "googleMapsUrl": "https://maps.app.goo.gl/N7Bhi2ZXWL3PU5tN6?g_st=ac",
+  "website": null,
+  "address": "Torvehallerne, Frederiksborggade 21 (stall D10), 1360 Copenhagen K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
