@@ -1,0 +1,28 @@
+{
+  "id": "bar-sportif-copenhagen",
+  "slug": "bar-sportif",
+  "name": "Bar Sportif",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6816318,
+    "longitude": 12.580237
+  },
+  "vibe": "hipster",
+  "serves": [
+    "cocktails",
+    "beer-wine"
+  ],
+  "tags": [
+    "sports",
+    "cocktails"
+  ],
+  "recommendation": "Just down the street from Bar Vitrine, this is a hipster sports bar! Yes, they have some screens that show sports, but very tastefully :) Excellent cocktails and an OK beer selection. Excellent food, and if you can't get a seat at Bar Vitrine, this is a very pleasant substitute, as they don't get nearly as packed.",
+  "googleMapsUrl": "https://maps.app.goo.gl/Dcop8Z7s6fvo4A4F8",
+  "website": null,
+  "address": "Gammel Mønt 33, 1117 Copenhagen K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
