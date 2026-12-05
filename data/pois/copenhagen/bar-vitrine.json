@@ -1,0 +1,31 @@
+{
+  "id": "bar-vitrine-copenhagen",
+  "slug": "bar-vitrine",
+  "name": "Bar Vitrine",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6819583,
+    "longitude": 12.5794641
+  },
+  "vibe": "hipster",
+  "serves": [
+    "cocktails",
+    "beer-wine"
+  ],
+  "tags": [
+    "wine",
+    "cocktails",
+    "small-plates",
+    "no-reservations",
+    "outdoor-seating"
+  ],
+  "recommendation": "Wine bar with excellent snack food. This is about as hipster as it gets. They take no reservations, so you have to test your luck to see if you can get a seat in the huge picture windows or at the large table in the middle. They have some nice seating outside on the sidewalk in the summer. The wine and cocktail selection is exquisite and the food is delicious.",
+  "googleMapsUrl": "https://maps.app.goo.gl/GPmRkZo5DRD3fhRh7",
+  "website": null,
+  "address": "Møntergade 5, 1116 Copenhagen K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
