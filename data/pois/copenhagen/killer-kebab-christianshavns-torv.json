@@ -1,0 +1,32 @@
+{
+  "id": "killer-kebab-christianshavns-torv-copenhagen",
+  "slug": "killer-kebab-christianshavns-torv",
+  "name": "Killer Kebab – Christianshavns Torv",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6717518,
+    "longitude": 12.5916968
+  },
+  "vibe": "hipster",
+  "serves": [
+    "lunch",
+    "dinner",
+    "beer-wine"
+  ],
+  "tags": [
+    "kebab",
+    "christianshavn",
+    "craft-beer",
+    "favourite",
+    "vegetarian"
+  ],
+  "recommendation": "This is hipster kebab in the best way possible - short menu, delicious food, and the wraps are made with sourdough flatbread and fresh ingredients. My favourite is the falafel wrap (they put apple slices and truffle mayo in there)! This is a local chain - they have locations around town, but this one is across the road from my apartment and I visit it way too often. Craft beer on tap if you feel the need, and the lemonade is excellent.",
+  "googleMapsUrl": "https://maps.app.goo.gl/cfsispqaqbP6QbD17",
+  "website": null,
+  "address": "Dronningensgade 46, 1420 Copenhagen K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
