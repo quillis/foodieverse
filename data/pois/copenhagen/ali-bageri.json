@@ -1,0 +1,31 @@
+{
+  "id": "ali-bageri-copenhagen",
+  "slug": "ali-bageri",
+  "name": "Ali Bageri",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.7029857,
+    "longitude": 12.5444126
+  },
+  "vibe": "no-frills",
+  "serves": [
+    "breakfast-brunch",
+    "bakery",
+    "lunch"
+  ],
+  "tags": [
+    "bakery",
+    "brunch",
+    "hidden-gem",
+    "middle-eastern"
+  ],
+  "recommendation": "Tucked away inside a courtyard, this is a Middle Eastern bakery and lunch place. Get your kaak, foul or manaish. They have excellent shakshuka for brunch as well.",
+  "googleMapsUrl": "https://maps.app.goo.gl/gYTAfsBuKgSUEgkcA",
+  "website": null,
+  "address": "Heimdalsgade 39, 2200 København N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
