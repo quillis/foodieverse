@@ -1,0 +1,29 @@
+{
+  "id": "bootleggers-islands-brygge-copenhagen",
+  "slug": "bootleggers-islands-brygge",
+  "name": "Bootleggers Islands Brygge",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6665201,
+    "longitude": 12.5804033
+  },
+  "vibe": "no-frills",
+  "serves": [
+    "dinner",
+    "beer-wine"
+  ],
+  "tags": [
+    "craft-beer",
+    "sports",
+    "burgers"
+  ],
+  "recommendation": "Bootleggers has a number of bars around town, and all of them have an excellent selection of beer (their own House Hooch is no slouch!). They are known for free popcorn, and you can watch sports on the big screens around the bar. This location, however, is co-located with Fatty's Burgers - consistently ranked in the top 5 burgers in Copenhagen, and well-deserved. Delicious burgers, excellent craft brew - what more could you want?\n\nIncidentally, you can find the same combo on Rantzausgade in Nørrebro, but since I live nearby, I prefer this Islands Brygge location.",
+  "googleMapsUrl": "https://maps.app.goo.gl/GDsiF78tQYkc12cq9",
+  "website": null,
+  "address": "Njalsgade 19D, 2300 København S",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
