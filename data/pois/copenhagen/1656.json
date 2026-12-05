@@ -1,0 +1,29 @@
+{
+  "id": "1656-copenhagen",
+  "slug": "1656",
+  "name": "1656",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.6699318,
+    "longitude": 12.5583188
+  },
+  "vibe": "hipster",
+  "serves": [
+    "cocktails",
+    "beer-wine"
+  ],
+  "tags": [
+    "cocktails",
+    "hidden-gem",
+    "craft-beer"
+  ],
+  "recommendation": "This is a cocktail bar – no really, just push the graffiti-covered door with no sign on it, be brave! It's a lovely space inside with nice cocktails and a pretty good beer selection. Not as creative as some of the other cocktail bars on this list, but hey, the speakeasy vibe makes up for it.",
+  "googleMapsUrl": "https://maps.app.goo.gl/ZhXGMwN1DmsWhQgu7",
+  "website": null,
+  "address": "Gasværksvej 33, 1656 København V, Copenhagen",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
