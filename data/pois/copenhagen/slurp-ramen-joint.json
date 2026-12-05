@@ -8,7 +8,7 @@
     "latitude": 55.685122,
     "longitude": 12.567232
   },
-  "vibe": "casual",
+  "vibe": "hipster",
   "serves": [
     "dinner"
   ],
@@ -24,5 +24,5 @@
   "images": [],
   "status": "active",
   "createdAt": "2026-10-15",
-  "updatedAt": "2026-10-15"
+  "updatedAt": "2026-12-05"
 }
