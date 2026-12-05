@@ -1,0 +1,29 @@
+{
+  "id": "et-cetera-copenhagen",
+  "slug": "et-cetera",
+  "name": "Et Cetera",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.7035325,
+    "longitude": 12.548526
+  },
+  "vibe": "hipster",
+  "serves": [
+    "lunch"
+  ],
+  "tags": [
+    "tiny",
+    "chinese",
+    "cookies",
+    "asian"
+  ],
+  "recommendation": "A tiny hipster lunch place – just a lunch counter and a couple of window seats – that serves delicious Asian food: a mix of Japanese, Chinese and whatever the chef feels like. Try the cookies!",
+  "googleMapsUrl": "https://maps.app.goo.gl/nAHQhdZAfFQenDbM6",
+  "website": null,
+  "address": "Haraldsgade 3, 2200 Copenhagen N",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-05",
+  "updatedAt": "2026-12-05"
+}
