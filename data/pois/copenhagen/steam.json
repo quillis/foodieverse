@@ -1,0 +1,28 @@
+{
+  "id": "steam-copenhagen",
+  "slug": "steam",
+  "name": "Steam",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "location": {
+    "latitude": 55.679733,
+    "longitude": 12.576178
+  },
+  "vibe": "casual",
+  "serves": [
+    "dinner"
+  ],
+  "tags": [
+    "basement",
+    "city-center",
+    "chinese"
+  ],
+  "recommendation": "Located in a basement space in the center of the city, Steam is a relaxed and cozy place for getting your copper pot vermicelli for dinner, basically Chinese deliciousness. Excellent choice of drinks and lovely appetizers.",
+  "googleMapsUrl": "https://maps.app.goo.gl/ub6dioQAN1SR2MEp7?g_st=ac",
+  "website": null,
+  "address": "Gråbrødretorv 9, 1154 København K",
+  "images": [],
+  "status": "active",
+  "createdAt": "2026-12-07",
+  "updatedAt": "2026-12-07"
+}
